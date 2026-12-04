@@ -112,7 +112,9 @@ HEADERS = dict(S.HEADERS)
 TRABAJADORES = 3
 PAUSA = 0.6            # por trabajador: ~4-5 fichas por segundo en total
 DIST_DUPLICADO_M = 80
-VERSION_FILTRO = 2      # v2: ya no se exige shared_commission; las 'fuera' de v1 se vuelven a revisar
+VERSION_FILTRO = 3      # v2: ya no se exige shared_commission; las 'fuera' de v1 se vuelven a revisar
+                        # v3 (dic-2026): también entra Tepic, Nayarit; las 'fuera' se vuelven a revisar
+ESTADOS_OK = {"jalisco", "nayarit"}   # Nayarit solo para Tepic (ver ALIAS_MUNICIPIO en inventario_sync)
 VERSION_DATOS = 5       # v5: además guardan el código del asesor que publica (originador)
 TOLERANCIA_PRECIO = 0.03
 
@@ -205,7 +207,7 @@ def leer_ficha(url):
     loc = p.get("location") or {}
     estado = (loc.get("mexican_state") or loc.get("state") or "").lower()
     municipio = S.ALIAS_MUNICIPIO.get(S.sin_acentos(loc.get("municipality") or "").lower()) if loc.get("municipality") else None
-    if estado != "jalisco" or not municipio:
+    if estado not in ESTADOS_OK or not municipio or (estado == "nayarit") != (municipio == "Tepic"):
         return "fuera", []
     og = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"', r.text)
     tipo = _tipo(og.group(1) if og else "", p.get("property_type"))
@@ -367,7 +369,7 @@ def main():
                   or (cache[u].get("estado") == "fuera" and cache[u].get("v") != VERSION_FILTRO)
                   or (cache[u].get("estado") not in ("fuera", "error") and (cache[u].get("vd") or 0) < VERSION_DATOS)]
     # primero las que probablemente son de la ZMG (más útiles si el tiempo no alcanza)
-    zmg = re.compile(r"zapopan|guadalajara|tlaquepaque|tonala|tlajomulco|salto|jalisco", re.I)
+    zmg = re.compile(r"zapopan|guadalajara|tlaquepaque|tonala|tlajomulco|salto|jalisco|tepic|nayarit", re.I)
     pendientes.sort(key=lambda u: 0 if zmg.search(u) else 1)
     if args.max_fichas:
         pendientes = pendientes[:args.max_fichas]
