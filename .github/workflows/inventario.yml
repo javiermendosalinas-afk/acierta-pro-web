@@ -93,7 +93,7 @@ jobs:
             echo "Sin cambios que publicar"
           else
             git commit -m "Inventario: corrida $(date -u +%F)"
-            git pull --rebase -q || true
+            git pull --rebase --autostash -q || true
             git push
           fi
 
