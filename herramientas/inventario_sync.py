@@ -49,8 +49,13 @@ MUNICIPIOS = {
     "tonala": "Tonalá",
     "tlajomulco-de-zuniga": "Tlajomulco de Zúñiga",
     "el-salto": "El Salto",            # SOLO segmento comercial (corredor industrial: bodegas, naves)
+    "tepic": "Tepic",                  # dic-2026: Tepic, Nayarit (la atiende la coach de Tepic)
 }
 MUNICIPIOS_SOLO_COMERCIAL = {"El Salto"}
+# Estado de cada municipio en la URL de aciertamax.com (por omisión, Jalisco)
+ESTADO_DE_MUNICIPIO = {"tepic": "nayarit"}
+# Territorios nuevos: si su búsqueda no responde, NO frenan la actualización del resto del inventario
+MUNICIPIOS_OPCIONALES = {"Tepic"}
 # Como puede venir escrito el municipio en una tarjeta -> canonico
 ALIAS_MUNICIPIO = {
     "guadalajara": "Guadalajara",
@@ -61,6 +66,7 @@ ALIAS_MUNICIPIO = {
     "tlajomulco de zuniga": "Tlajomulco de Zúñiga",
     "tlajomulco": "Tlajomulco de Zúñiga",
     "el salto": "El Salto",
+    "tepic": "Tepic",
 }
 
 OPERACIONES = {"VENTA": "properties", "RENTA": "rentals"}
@@ -464,9 +470,10 @@ def _pasada(session, operacion, slug_operacion, slug_municipio, orden, paginas_m
     solo fichas ya vistas (las dos pasadas ya se encontraron)."""
     filas, pagina, completo, toco = [], 1, True, False
     while True:
-        url = f"{BASE}/{slug_operacion}/mexico/jalisco/{slug_municipio}?sort_by={orden}"
+        estado_url = ESTADO_DE_MUNICIPIO.get(slug_municipio, "jalisco")
+        url = f"{BASE}/{slug_operacion}/mexico/{estado_url}/{slug_municipio}?sort_by={orden}"
         if pagina > 1:
-            url = f"{BASE}/{slug_operacion}/mexico/jalisco/{slug_municipio}?page={pagina}&sort_by={orden}"
+            url = f"{BASE}/{slug_operacion}/mexico/{estado_url}/{slug_municipio}?page={pagina}&sort_by={orden}"
         resp = get_con_reintentos(session, url)
         if resp is None:
             completo = False
@@ -643,7 +650,7 @@ GRUPOS_TIPO = {   # igual que AM.GRUPOS_TIPO en js/comun.js
 ETIQUETA_HASHTAG_TIPO = {"casa": "Casa", "departamento": "Departamento", "terreno": "Terreno",
                          "local": "LocalComercial", "oficina": "Oficina", "bodega": "Bodega", "edificio": "Edificio"}
 HASHTAG_MUNICIPIO = {"Guadalajara": "Guadalajara", "Zapopan": "Zapopan", "Tlaquepaque": "Tlaquepaque",
-                     "Tonalá": "Tonala", "Tlajomulco de Zúñiga": "Tlajomulco", "El Salto": "ElSalto"}
+                     "Tonalá": "Tonala", "Tlajomulco de Zúñiga": "Tlajomulco", "El Salto": "ElSalto", "Tepic": "Tepic"}
 RANGOS_VENTA = [(1e6, "Menos de $1 millón"), (2e6, "$1 a $2 millones"), (3e6, "$2 a $3 millones"),
                 (5e6, "$3 a $5 millones"), (8e6, "$5 a $8 millones"), (12e6, "$8 a $12 millones"),
                 (20e6, "$12 a $20 millones"), (40e6, "$20 a $40 millones")]
@@ -1153,7 +1160,7 @@ def main():
                 filas_mun, completo = recorrer(session, operacion, slug_op, slug_mun, args.paginas_max)
                 tarjetas.extend(filas_mun)
                 cuenta_combo[(nombre, operacion)] = len(filas_mun)
-                if not completo:
+                if not completo and nombre not in MUNICIPIOS_OPCIONALES:
                     incompletos.append(f"{operacion} {nombre}")
 
         # --- construir y deduplicar
