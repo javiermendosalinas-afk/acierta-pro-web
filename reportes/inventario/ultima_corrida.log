@@ -1,4 +1,3 @@
-  RENTA zapopan [price-desc] pag 27: 18 (acum 486)
   RENTA zapopan [price-desc] pag 28: 18 (acum 504)
   RENTA zapopan [price-desc] pag 29: 18 (acum 522)
   RENTA zapopan [price-desc] pag 30: 18 (acum 540)
@@ -40,9 +39,7 @@
   RENTA zapopan [price-desc] pag 66: 18 (acum 1188)
   RENTA zapopan [price-desc] pag 67: 18 (acum 1206)
   RENTA zapopan [price-desc] pag 68: 18 (acum 1224)
-  RENTA zapopan [price-desc] pag 69: 18 (acum 1242)
-  RENTA zapopan [price-desc] pag 70: 18 (acum 1260)
-  RENTA zapopan [price-desc] pag 71: 4 (acum 1264)
+  RENTA zapopan [price-desc] pag 69: 8 (acum 1232)
 
 == RENTA - Tlaquepaque ==
   RENTA tlaquepaque [price-desc] pag 1: 18 (acum 18)
@@ -55,13 +52,13 @@
   RENTA tlaquepaque [price-desc] pag 8: 18 (acum 144)
   RENTA tlaquepaque [price-desc] pag 9: 18 (acum 162)
   RENTA tlaquepaque [price-desc] pag 10: 18 (acum 180)
-  RENTA tlaquepaque [price-desc] pag 11: 8 (acum 188)
+  RENTA tlaquepaque [price-desc] pag 11: 6 (acum 186)
 
 == RENTA - Tonalá ==
   RENTA tonala [price-desc] pag 1: 18 (acum 18)
   RENTA tonala [price-desc] pag 2: 18 (acum 36)
   RENTA tonala [price-desc] pag 3: 18 (acum 54)
-  RENTA tonala [price-desc] pag 4: 10 (acum 64)
+  RENTA tonala [price-desc] pag 4: 9 (acum 63)
 
 == RENTA - Tlajomulco de Zúñiga ==
   RENTA tlajomulco-de-zuniga [price-desc] pag 1: 18 (acum 18)
@@ -80,8 +77,7 @@
   RENTA tlajomulco-de-zuniga [price-desc] pag 14: 18 (acum 252)
   RENTA tlajomulco-de-zuniga [price-desc] pag 15: 18 (acum 270)
   RENTA tlajomulco-de-zuniga [price-desc] pag 16: 18 (acum 288)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 17: 18 (acum 306)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 18: 4 (acum 310)
+  RENTA tlajomulco-de-zuniga [price-desc] pag 17: 16 (acum 304)
 
 == RENTA - El Salto ==
   RENTA el-salto [price-desc] pag 1: 18 (acum 18)
@@ -89,62 +85,66 @@
   RENTA el-salto [price-desc] pag 3: 18 (acum 54)
   RENTA el-salto [price-desc] pag 4: 18 (acum 72)
   RENTA el-salto [price-desc] pag 5: 18 (acum 90)
-  RENTA el-salto [price-desc] pag 6: 1 (acum 91)
+  RENTA el-salto [price-desc] pag 6: 3 (acum 93)
 
 == RENTA - Tepic ==
-  terrenos: 250 fichas leídas (250 con dato)
-Fichas completas de EasyBroker (descripción y fotos): 10,794
-Terrenos: 380 fichas consultadas (380 con dato) · 6772 propiedades con terreno en total · vía fichas de aciertamax.com
-Limpieza: {'fuera_no_vivienda': 0, 'terrenos_corregidos': 0, 'marcadas_revisar': 42, 'titulos': 4838}
+Fichas completas de EasyBroker (descripción y fotos): 10,707
+Terrenos: 41 fichas consultadas (41 con dato) · 6711 propiedades con terreno en total · vía fichas de aciertamax.com
+Limpieza: {'fuera_no_vivienda': 0, 'terrenos_corregidos': 0, 'marcadas_revisar': 41, 'titulos': 4800}
 
-# Inventario acierta.pro - corrida 2026-12-24
+# Inventario acierta.pro - corrida 2026-12-28
 
-- Fichas publicadas: **10,921**
-- Por segmento: {'comercial': 2640, 'vivienda': 8405}
-- Por segmento y operacion: {'comercial/RENTA': 1511, 'vivienda/RENTA': 1469, 'comercial/VENTA': 1129, 'vivienda/VENTA': 6936}
-- Por municipio: {'El Salto': 148, 'Guadalajara': 3317, 'Tlajomulco de Zúñiga': 1820, 'Tlaquepaque': 595, 'Tonalá': 309, 'Zapopan': 4845, 'Tepic': 11}
-- Segmento por: {'tipo comercial': 2495, 'por decidir -> vivienda': 1483, 'palabra clave en el titulo': 145, 'tipo de vivienda': 6922}
+- Fichas publicadas: **10,839**
+- Por segmento: {'comercial': 2626, 'vivienda': 8332}
+- Por segmento y operacion: {'comercial/RENTA': 1501, 'vivienda/RENTA': 1431, 'comercial/VENTA': 1125, 'vivienda/VENTA': 6901}
+- Por municipio: {'El Salto': 149, 'Guadalajara': 3303, 'Tlajomulco de Zúñiga': 1797, 'Tlaquepaque': 583, 'Tonalá': 303, 'Zapopan': 4812, 'Tepic': 11}
+- Segmento por: {'tipo comercial': 2478, 'por decidir -> vivienda': 1461, 'palabra clave en el titulo': 148, 'tipo de vivienda': 6871}
 
 ## Contra la corrida anterior (mismos 4 municipios)
-- Nuevas: 689 | Bajas: 476 | Cambios de precio: 97
+- Nuevas: 240 | Bajas: 203 | Cambios de precio: 22
 - Fichas de otros municipios retiradas del sitio: 0
 
 ## Calidad
-- Precios BLOQUEADOS (no publicados, verificar con el originador): 59
-- Precios con AVISO (publicados, conviene revisar): 79
-- Precios por m2 convertidos a total: 271 (el anuncio lo dice: 269 | inferidos, con aviso: 2)
+- Precios BLOQUEADOS (no publicados, verificar con el originador): 60
+- Precios con AVISO (publicados, conviene revisar): 78
+- Precios por m2 convertidos a total: 264 (el anuncio lo dice: 262 | inferidos, con aviso: 2)
 - Anuncios que dicen 'por m2' pero el numero ya era el total (error de captura en EasyBroker, se publican tal cual con aviso): 33
 - Fotos rescatadas desde la pagina de detalle: 0
 - Fichas sin foto: 0 (descartadas del sitio: 0)
-- Fuera de zona descartadas: 65 | Duplicadas: 30
+- Fuera de zona descartadas: 66 | Duplicadas: 18
 - AVISO tope EasyBroker: VENTA zapopan: ni con las dos pasadas se cubrio todo (+1800 en la segunda); pueden faltar fichas de precio medio
-- Prueba de foto grande: 11/12 fotos con lado mayor >= 900px (326x451, 1200x1600, 1200x900, 900x1200, 1200x900, 1200x895, 1200x900, 1200x533, 1200x900, 900x1200, 1200x992, 1200x900)
+- Prueba de foto grande: 10/12 fotos con lado mayor >= 900px (326x451, 1200x1600, 1200x900, 1200x960, 800x1200, 900x1200, 1079x522, 1160x868, 281x375, 1200x956, 912x1200, 1200x900)
 
 Reportes: reportes/inventario/anomalias_precio.csv, sin_foto.csv y precios_por_m2.csv
-Sitemap de NeoJaus: 31,217 fichas · en caché: 31,355
-Fichas por revisar (nuevas o modificadas): 7,010
-  500 revisadas · {'ok': 443, 'fuera': 53, 'baja': 4}
-  1,000 revisadas · {'ok': 873, 'fuera': 120, 'baja': 7}
-  1,500 revisadas · {'ok': 1308, 'fuera': 177, 'baja': 15}
-  2,000 revisadas · {'ok': 1739, 'fuera': 240, 'baja': 21}
-  2,500 revisadas · {'ok': 2048, 'fuera': 430, 'baja': 22}
-  3,000 revisadas · {'ok': 2341, 'fuera': 636, 'baja': 23}
-  3,500 revisadas · {'ok': 2659, 'fuera': 818, 'baja': 23}
-  4,000 revisadas · {'ok': 2980, 'fuera': 995, 'baja': 25}
-  4,500 revisadas · {'ok': 3298, 'fuera': 1175, 'baja': 27}
-  5,000 revisadas · {'ok': 3619, 'fuera': 1354, 'baja': 27}
-  5,500 revisadas · {'ok': 3950, 'fuera': 1523, 'baja': 27}
-  6,000 revisadas · {'ok': 4256, 'fuera': 1713, 'baja': 31}
-  6,500 revisadas · {'ok': 4557, 'fuera': 1909, 'baja': 34}
-  7,000 revisadas · {'ok': 4861, 'fuera': 2102, 'baja': 37}
-Revisadas en esta corrida: 7,010 {'ok': 4870, 'fuera': 2103, 'baja': 37} · pendientes para la siguiente: 0
+Sitemap de NeoJaus: 30,831 fichas · en caché: 31,217
+Fichas por revisar (nuevas o modificadas): 9,926
+  500 revisadas · {'ok': 428, 'fuera': 72}
+  1,000 revisadas · {'ok': 869, 'fuera': 131}
+  1,500 revisadas · {'ok': 1317, 'fuera': 183}
+  2,000 revisadas · {'ok': 1735, 'fuera': 265}
+  2,500 revisadas · {'ok': 2148, 'fuera': 352}
+  3,000 revisadas · {'ok': 2368, 'fuera': 632}
+  3,500 revisadas · {'ok': 2583, 'fuera': 917}
+  4,000 revisadas · {'ok': 2787, 'fuera': 1213}
+  4,500 revisadas · {'ok': 3017, 'fuera': 1483}
+  5,000 revisadas · {'ok': 3249, 'fuera': 1751}
+  5,500 revisadas · {'ok': 3452, 'fuera': 2048}
+  6,000 revisadas · {'ok': 3661, 'fuera': 2339}
+  6,500 revisadas · {'ok': 3862, 'fuera': 2638}
+  7,000 revisadas · {'ok': 4076, 'fuera': 2924}
+  7,500 revisadas · {'ok': 4275, 'fuera': 3225}
+  8,000 revisadas · {'ok': 4478, 'fuera': 3522}
+  8,500 revisadas · {'ok': 4707, 'fuera': 3793}
+  9,000 revisadas · {'ok': 4927, 'fuera': 4073}
+  9,500 revisadas · {'ok': 5157, 'fuera': 4343}
+Revisadas en esta corrida: 9,926 {'ok': 5342, 'fuera': 4584} · pendientes para la siguiente: 0
 
-# NeoJaus (bolsa AMPI) - corrida 2026-12-24
+# NeoJaus (bolsa AMPI) - corrida 2026-12-28
 
-- Fichas en el sitemap de NeoJaus: 31,217 · revisadas en esta corrida: 7,010 · pendientes: 0
-- Resultado de lo revisado: {'ok': 4870, 'fuera': 2103, 'baja': 37} (ok = activa y en la ZMG)
-- Registros activos en la ZMG: 15,468 · bloqueados por precio o sin foto: 219
-- Gemelas: 3,322 también están en EasyBroker (se conservan en la bolsa y se anotan) · 2,010 repetidas dentro de NeoJaus (se muestra una)
-- **Fichas de la bolsa NeoJaus: 13,158** · por segmento {'comercial': 2571, 'vivienda': 10587} · por municipio {'El Salto': 117, 'Guadalajara': 3846, 'Tlajomulco de Zúñiga': 2066, 'Tlaquepaque': 705, 'Tonalá': 310, 'Zapopan': 6102, 'Tepic': 12}
-- acierta.pro sigue solo con EasyBroker: 10,921 fichas
-Fichas completas (fotos y descripción): 12,925 de 13,158
+- Fichas en el sitemap de NeoJaus: 30,831 · revisadas en esta corrida: 9,926 · pendientes: 0
+- Resultado de lo revisado: {'ok': 5342, 'fuera': 4584} (ok = activa y en la ZMG)
+- Registros activos en la ZMG: 15,438 · bloqueados por precio o sin foto: 190
+- Gemelas: 3,353 también están en EasyBroker (se conservan en la bolsa y se anotan) · 2,025 repetidas dentro de NeoJaus (se muestra una)
+- **Fichas de la bolsa NeoJaus: 13,143** · por segmento {'comercial': 2598, 'vivienda': 10545} · por municipio {'El Salto': 117, 'Guadalajara': 3853, 'Tlajomulco de Zúñiga': 2058, 'Tlaquepaque': 694, 'Tonalá': 310, 'Zapopan': 6099, 'Tepic': 12}
+- acierta.pro sigue solo con EasyBroker: 10,839 fichas
+Fichas completas (fotos y descripción): 12,907 de 13,143

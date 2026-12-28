@@ -36,6 +36,7 @@ BLOQUEADA (no publicada),EB-VX4324,RENTA,oficina,Guadalajara,,MXN,469.0,sin prec
 BLOQUEADA (no publicada),EB-VX4659,RENTA,oficina,Guadalajara,,MXN,90.0,sin precio,https://www.aciertamax.com/property/oficinas-corporativo-hsbc-punto-sau-paulo-piso-25-en-renta-guadalajara,
 BLOQUEADA (no publicada),EB-WI8929,RENTA,oficina,Guadalajara,480.0,MXN,,el anuncio es por m2 (480) pero no trae superficie,https://www.aciertamax.com/property/oficinas-corporativas-aaa-en-bravante,$480 MXN por m²
 BLOQUEADA (no publicada),EB-MP3873,RENTA,oficina,Guadalajara,450.0,MXN,,el anuncio es por m2 (450) pero no trae superficie,https://www.aciertamax.com/property/torre-bansi-oficinas-en-renta,$450 MXN por m²
+BLOQUEADA (no publicada),EB-PL2222,RENTA,departamento,Zapopan,,MXN,101.0,sin precio,https://www.aciertamax.com/property/archivo-fotografico-solares,
 BLOQUEADA (no publicada),EB-WO9216,RENTA,local comercial,Zapopan,450.0,MXN,,el anuncio es por m2 (450) pero no trae superficie,https://www.aciertamax.com/property/local-comercial-en-obra-gris-450-00-por-m2,$450 MXN por m²
 BLOQUEADA (no publicada),EB-VE7022,RENTA,bodega comercial,Zapopan,445.0,MXN,,el anuncio es por m2 (445) pero no trae superficie,https://www.aciertamax.com/property/renta-de-bodega-espacios-de-almacenamiento-en-parque-industrial-belenes-norte,$445 MXN por m²
 BLOQUEADA (no publicada),EB-RZ8490,RENTA,terreno comercial,Zapopan,25.0,MXN,56000.0,renta demasiado baja (25),https://www.aciertamax.com/property/terreno-sobre-av-5-de-mayo-en-san-juan-de-ocotan,$25 MXN por m²
@@ -110,7 +111,6 @@ AVISO (publicada),EB-WZ8601,VENTA,terreno,Tepic,22500000.0,MXN,,m2 dudoso (17); 
 AVISO (publicada),EB-WS6148,RENTA,bodega comercial,Guadalajara,294598.0,MXN,1847.0,"el anuncio dice 'por m2' pero 294,598 es el total (equivale a 160 por m2)",https://www.aciertamax.com/property/bodega-comercial-en-parque-industrial-colon-industrial,"$294,598 MXN por m²"
 AVISO (publicada),EB-JX7757,RENTA,oficina,Guadalajara,70000.0,MXN,148.0,"el anuncio dice 'por m2' pero 70,000 es el total (equivale a 473 por m2)",https://www.aciertamax.com/property/oficina-en-venta-en-ccapital-country-club-zapopan,"$70,000 MXN por m²"
 AVISO (publicada),EB-MS5881,RENTA,oficina,Guadalajara,30000.0,MXN,,m2 dudoso (4); se publica sin m2,https://www.aciertamax.com/property/oficinas-en-renta-en-lujosos-espacios-co-working,"$30,000 MXN"
-AVISO (publicada),EB-XP1138,RENTA,departamento,Guadalajara,13150.0,MXN,,m2 dudoso (10); se publica sin m2,https://www.aciertamax.com/property/lofts-argansola,"$13,150 MXN"
 AVISO (publicada),EB-XO6750,RENTA,habitación,Guadalajara,4500.0,MXN,,m2 dudoso (14); se publica sin m2,https://www.aciertamax.com/property/cuarto-amueblado-en-renta-con-bano-privado-y-servicios-incluidos-en-guadalajara,"$4,500 MXN"
 AVISO (publicada),EB-XP0258,RENTA,habitación,Guadalajara,4200.0,MXN,,m2 dudoso (12); se publica sin m2,https://www.aciertamax.com/property/cuarto-amueblado-en-renta-ideal-para-estudiantes-del-cucei,"$4,200 MXN"
 AVISO (publicada),EB-XK9001,RENTA,oficina,Guadalajara,4000.0,MXN,,m2 dudoso (5); se publica sin m2,https://www.aciertamax.com/property/oficina-en-renta-con-servicios-inluidos-en-hidalgo,"$4,000 MXN"
