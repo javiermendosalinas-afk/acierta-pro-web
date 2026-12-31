@@ -1,150 +1,58 @@
-  RENTA zapopan [price-desc] pag 28: 18 (acum 504)
-  RENTA zapopan [price-desc] pag 29: 18 (acum 522)
-  RENTA zapopan [price-desc] pag 30: 18 (acum 540)
-  RENTA zapopan [price-desc] pag 31: 18 (acum 558)
-  RENTA zapopan [price-desc] pag 32: 18 (acum 576)
-  RENTA zapopan [price-desc] pag 33: 18 (acum 594)
-  RENTA zapopan [price-desc] pag 34: 18 (acum 612)
-  RENTA zapopan [price-desc] pag 35: 18 (acum 630)
-  RENTA zapopan [price-desc] pag 36: 18 (acum 648)
-  RENTA zapopan [price-desc] pag 37: 18 (acum 666)
-  RENTA zapopan [price-desc] pag 38: 18 (acum 684)
-  RENTA zapopan [price-desc] pag 39: 18 (acum 702)
-  RENTA zapopan [price-desc] pag 40: 18 (acum 720)
-  RENTA zapopan [price-desc] pag 41: 18 (acum 738)
-  RENTA zapopan [price-desc] pag 42: 18 (acum 756)
-  RENTA zapopan [price-desc] pag 43: 18 (acum 774)
-  RENTA zapopan [price-desc] pag 44: 18 (acum 792)
-  RENTA zapopan [price-desc] pag 45: 18 (acum 810)
-  RENTA zapopan [price-desc] pag 46: 18 (acum 828)
-  RENTA zapopan [price-desc] pag 47: 18 (acum 846)
-  RENTA zapopan [price-desc] pag 48: 18 (acum 864)
-  RENTA zapopan [price-desc] pag 49: 18 (acum 882)
-  RENTA zapopan [price-desc] pag 50: 18 (acum 900)
-  RENTA zapopan [price-desc] pag 51: 18 (acum 918)
-  RENTA zapopan [price-desc] pag 52: 18 (acum 936)
-  RENTA zapopan [price-desc] pag 53: 18 (acum 954)
-  RENTA zapopan [price-desc] pag 54: 18 (acum 972)
-  RENTA zapopan [price-desc] pag 55: 18 (acum 990)
-  RENTA zapopan [price-desc] pag 56: 18 (acum 1008)
-  RENTA zapopan [price-desc] pag 57: 18 (acum 1026)
-  RENTA zapopan [price-desc] pag 58: 18 (acum 1044)
-  RENTA zapopan [price-desc] pag 59: 18 (acum 1062)
-  RENTA zapopan [price-desc] pag 60: 18 (acum 1080)
-  RENTA zapopan [price-desc] pag 61: 18 (acum 1098)
-  RENTA zapopan [price-desc] pag 62: 18 (acum 1116)
-  RENTA zapopan [price-desc] pag 63: 18 (acum 1134)
-  RENTA zapopan [price-desc] pag 64: 18 (acum 1152)
-  RENTA zapopan [price-desc] pag 65: 18 (acum 1170)
-  RENTA zapopan [price-desc] pag 66: 18 (acum 1188)
-  RENTA zapopan [price-desc] pag 67: 18 (acum 1206)
-  RENTA zapopan [price-desc] pag 68: 18 (acum 1224)
-  RENTA zapopan [price-desc] pag 69: 8 (acum 1232)
+
+== VENTA - Guadalajara ==
+  [HTTP 202] https://www.aciertamax.com/properties/mexico/jalisco/guadalajara?sort_by=price-desc
+
+== VENTA - Zapopan ==
+  [HTTP 202] https://www.aciertamax.com/properties/mexico/jalisco/zapopan?sort_by=price-desc
+
+== VENTA - Tlaquepaque ==
+  [HTTP 202] https://www.aciertamax.com/properties/mexico/jalisco/tlaquepaque?sort_by=price-desc
+
+== VENTA - Tonalá ==
+  [HTTP 202] https://www.aciertamax.com/properties/mexico/jalisco/tonala?sort_by=price-desc
+
+== VENTA - Tlajomulco de Zúñiga ==
+  [HTTP 202] https://www.aciertamax.com/properties/mexico/jalisco/tlajomulco-de-zuniga?sort_by=price-desc
+
+== VENTA - El Salto ==
+  [HTTP 202] https://www.aciertamax.com/properties/mexico/jalisco/el-salto?sort_by=price-desc
+
+== VENTA - Tepic ==
+  [HTTP 202] https://www.aciertamax.com/properties/mexico/nayarit/tepic?sort_by=price-desc
+
+== RENTA - Guadalajara ==
+  [HTTP 202] https://www.aciertamax.com/rentals/mexico/jalisco/guadalajara?sort_by=price-desc
+
+== RENTA - Zapopan ==
+  [HTTP 202] https://www.aciertamax.com/rentals/mexico/jalisco/zapopan?sort_by=price-desc
 
 == RENTA - Tlaquepaque ==
-  RENTA tlaquepaque [price-desc] pag 1: 18 (acum 18)
-  RENTA tlaquepaque [price-desc] pag 2: 18 (acum 36)
-  RENTA tlaquepaque [price-desc] pag 3: 18 (acum 54)
-  RENTA tlaquepaque [price-desc] pag 4: 18 (acum 72)
-  RENTA tlaquepaque [price-desc] pag 5: 18 (acum 90)
-  RENTA tlaquepaque [price-desc] pag 6: 18 (acum 108)
-  RENTA tlaquepaque [price-desc] pag 7: 18 (acum 126)
-  RENTA tlaquepaque [price-desc] pag 8: 18 (acum 144)
-  RENTA tlaquepaque [price-desc] pag 9: 18 (acum 162)
-  RENTA tlaquepaque [price-desc] pag 10: 18 (acum 180)
-  RENTA tlaquepaque [price-desc] pag 11: 6 (acum 186)
+  [HTTP 202] https://www.aciertamax.com/rentals/mexico/jalisco/tlaquepaque?sort_by=price-desc
 
 == RENTA - Tonalá ==
-  RENTA tonala [price-desc] pag 1: 18 (acum 18)
-  RENTA tonala [price-desc] pag 2: 18 (acum 36)
-  RENTA tonala [price-desc] pag 3: 18 (acum 54)
-  RENTA tonala [price-desc] pag 4: 9 (acum 63)
+  [HTTP 202] https://www.aciertamax.com/rentals/mexico/jalisco/tonala?sort_by=price-desc
 
 == RENTA - Tlajomulco de Zúñiga ==
-  RENTA tlajomulco-de-zuniga [price-desc] pag 1: 18 (acum 18)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 2: 18 (acum 36)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 3: 18 (acum 54)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 4: 18 (acum 72)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 5: 18 (acum 90)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 6: 18 (acum 108)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 7: 18 (acum 126)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 8: 18 (acum 144)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 9: 18 (acum 162)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 10: 18 (acum 180)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 11: 18 (acum 198)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 12: 18 (acum 216)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 13: 18 (acum 234)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 14: 18 (acum 252)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 15: 18 (acum 270)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 16: 18 (acum 288)
-  RENTA tlajomulco-de-zuniga [price-desc] pag 17: 16 (acum 304)
+  [HTTP 202] https://www.aciertamax.com/rentals/mexico/jalisco/tlajomulco-de-zuniga?sort_by=price-desc
 
 == RENTA - El Salto ==
-  RENTA el-salto [price-desc] pag 1: 18 (acum 18)
-  RENTA el-salto [price-desc] pag 2: 18 (acum 36)
-  RENTA el-salto [price-desc] pag 3: 18 (acum 54)
-  RENTA el-salto [price-desc] pag 4: 18 (acum 72)
-  RENTA el-salto [price-desc] pag 5: 18 (acum 90)
-  RENTA el-salto [price-desc] pag 6: 3 (acum 93)
+  [HTTP 202] https://www.aciertamax.com/rentals/mexico/jalisco/el-salto?sort_by=price-desc
 
 == RENTA - Tepic ==
-Fichas completas de EasyBroker (descripción y fotos): 10,707
-Terrenos: 41 fichas consultadas (41 con dato) · 6711 propiedades con terreno en total · vía fichas de aciertamax.com
-Limpieza: {'fuera_no_vivienda': 0, 'terrenos_corregidos': 0, 'marcadas_revisar': 41, 'titulos': 4800}
+  [HTTP 202] https://www.aciertamax.com/rentals/mexico/nayarit/tepic?sort_by=price-desc
 
-# Inventario acierta.pro - corrida 2026-12-28
-
-- Fichas publicadas: **10,839**
-- Por segmento: {'comercial': 2626, 'vivienda': 8332}
-- Por segmento y operacion: {'comercial/RENTA': 1501, 'vivienda/RENTA': 1431, 'comercial/VENTA': 1125, 'vivienda/VENTA': 6901}
-- Por municipio: {'El Salto': 149, 'Guadalajara': 3303, 'Tlajomulco de Zúñiga': 1797, 'Tlaquepaque': 583, 'Tonalá': 303, 'Zapopan': 4812, 'Tepic': 11}
-- Segmento por: {'tipo comercial': 2478, 'por decidir -> vivienda': 1461, 'palabra clave en el titulo': 148, 'tipo de vivienda': 6871}
-
-## Contra la corrida anterior (mismos 4 municipios)
-- Nuevas: 240 | Bajas: 203 | Cambios de precio: 22
-- Fichas de otros municipios retiradas del sitio: 0
-
-## Calidad
-- Precios BLOQUEADOS (no publicados, verificar con el originador): 60
-- Precios con AVISO (publicados, conviene revisar): 78
-- Precios por m2 convertidos a total: 264 (el anuncio lo dice: 262 | inferidos, con aviso: 2)
-- Anuncios que dicen 'por m2' pero el numero ya era el total (error de captura en EasyBroker, se publican tal cual con aviso): 33
-- Fotos rescatadas desde la pagina de detalle: 0
-- Fichas sin foto: 0 (descartadas del sitio: 0)
-- Fuera de zona descartadas: 66 | Duplicadas: 18
-- AVISO tope EasyBroker: VENTA zapopan: ni con las dos pasadas se cubrio todo (+1800 en la segunda); pueden faltar fichas de precio medio
-- Prueba de foto grande: 10/12 fotos con lado mayor >= 900px (326x451, 1200x1600, 1200x900, 1200x960, 800x1200, 900x1200, 1079x522, 1160x868, 281x375, 1200x956, 912x1200, 1200x900)
-
-Reportes: reportes/inventario/anomalias_precio.csv, sin_foto.csv y precios_por_m2.csv
-Sitemap de NeoJaus: 30,831 fichas · en caché: 31,217
-Fichas por revisar (nuevas o modificadas): 9,926
-  500 revisadas · {'ok': 428, 'fuera': 72}
-  1,000 revisadas · {'ok': 869, 'fuera': 131}
-  1,500 revisadas · {'ok': 1317, 'fuera': 183}
-  2,000 revisadas · {'ok': 1735, 'fuera': 265}
-  2,500 revisadas · {'ok': 2148, 'fuera': 352}
-  3,000 revisadas · {'ok': 2368, 'fuera': 632}
-  3,500 revisadas · {'ok': 2583, 'fuera': 917}
-  4,000 revisadas · {'ok': 2787, 'fuera': 1213}
-  4,500 revisadas · {'ok': 3017, 'fuera': 1483}
-  5,000 revisadas · {'ok': 3249, 'fuera': 1751}
-  5,500 revisadas · {'ok': 3452, 'fuera': 2048}
-  6,000 revisadas · {'ok': 3661, 'fuera': 2339}
-  6,500 revisadas · {'ok': 3862, 'fuera': 2638}
-  7,000 revisadas · {'ok': 4076, 'fuera': 2924}
-  7,500 revisadas · {'ok': 4275, 'fuera': 3225}
-  8,000 revisadas · {'ok': 4478, 'fuera': 3522}
-  8,500 revisadas · {'ok': 4707, 'fuera': 3793}
-  9,000 revisadas · {'ok': 4927, 'fuera': 4073}
-  9,500 revisadas · {'ok': 5157, 'fuera': 4343}
-Revisadas en esta corrida: 9,926 {'ok': 5342, 'fuera': 4584} · pendientes para la siguiente: 0
-
-# NeoJaus (bolsa AMPI) - corrida 2026-12-28
-
-- Fichas en el sitemap de NeoJaus: 30,831 · revisadas en esta corrida: 9,926 · pendientes: 0
-- Resultado de lo revisado: {'ok': 5342, 'fuera': 4584} (ok = activa y en la ZMG)
-- Registros activos en la ZMG: 15,438 · bloqueados por precio o sin foto: 190
-- Gemelas: 3,353 también están en EasyBroker (se conservan en la bolsa y se anotan) · 2,025 repetidas dentro de NeoJaus (se muestra una)
-- **Fichas de la bolsa NeoJaus: 13,143** · por segmento {'comercial': 2598, 'vivienda': 10545} · por municipio {'El Salto': 117, 'Guadalajara': 3853, 'Tlajomulco de Zúñiga': 2058, 'Tlaquepaque': 694, 'Tonalá': 310, 'Zapopan': 6099, 'Tepic': 12}
-- acierta.pro sigue solo con EasyBroker: 10,839 fichas
-Fichas completas (fotos y descripción): 12,907 de 13,143
+[FRENO] La corrida salio incompleta, NO se sobreescribe el inventario vigente:
+  - RENTA El Salto: 0 fichas vs 80 antes
+  - RENTA Guadalajara: 0 fichas vs 1021 antes
+  - RENTA Tlajomulco de Zúñiga: 0 fichas vs 284 antes
+  - RENTA Tlaquepaque: 0 fichas vs 181 antes
+  - RENTA Tonalá: 0 fichas vs 55 antes
+  - RENTA Zapopan: 0 fichas vs 1192 antes
+  - VENTA El Salto: 0 fichas vs 69 antes
+  - VENTA Guadalajara: 0 fichas vs 2213 antes
+  - VENTA Tlajomulco de Zúñiga: 0 fichas vs 1505 antes
+  - VENTA Tlaquepaque: 0 fichas vs 399 antes
+  - VENTA Tonalá: 0 fichas vs 243 antes
+  - VENTA Zapopan: 0 fichas vs 3586 antes
+  - total 0 vs 10839 antes
+  - paginacion interrumpida en: VENTA Guadalajara, VENTA Zapopan, VENTA Tlaquepaque, VENTA Tonalá, VENTA Tlajomulco de Zúñiga, VENTA El Salto, RENTA Guadalajara, RENTA Zapopan, RENTA Tlaquepaque, RENTA Tonalá, RENTA Tlajomulco de Zúñiga, RENTA El Salto
